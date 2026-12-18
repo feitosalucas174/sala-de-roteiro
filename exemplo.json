@@ -1,0 +1,10 @@
+{
+  "formato": "teatro",
+  "blocos": [
+    {"id":"B01","tipo":"cena","texto":"CENA 1","aprovado":true},
+    {"id":"B02","tipo":"rubrica","texto":"Lia entrega a chave a Rui. Rui guarda a chave.","aprovado":true},
+    {"id":"B03","tipo":"personagem","texto":"LIA","aprovado":true},
+    {"id":"B04","tipo":"fala","texto":"Era a última.","aprovado":true},
+    {"id":"B05","tipo":"nota","texto":"Conferir visibilidade na lateral.","aprovado":false}
+  ]
+}
