@@ -4,7 +4,7 @@
 
 Uma skill em português para desenvolver peças, filmes, séries, sketches, Reels e TikToks. Pode começar por uma imagem, uma fala solta ou um projeto em andamento.
 
-[Baixar a skill em ZIP](https://github.com/feitosalucas174/sala-de-roteiro/releases/latest/download/sala-de-roteiro.zip) · [Guia unificado](https://github.com/feitosalucas174/sala-de-roteiro/releases/latest/download/guia.md) · [Dossiê em Word](https://github.com/feitosalucas174/sala-de-roteiro/releases/latest/download/dossie.docx)
+[Baixar a skill em ZIP](https://raw.githubusercontent.com/feitosalucas174/sala-de-roteiro/main/downloads/sala-de-roteiro.zip) · [Guia unificado](https://raw.githubusercontent.com/feitosalucas174/sala-de-roteiro/main/downloads/guia.md) · [Dossiê em Word](https://raw.githubusercontent.com/feitosalucas174/sala-de-roteiro/main/downloads/dossie.docx)
 
 ## Como começar
 
