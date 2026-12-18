@@ -17,7 +17,7 @@ Leitura localizada de capas e aberturas. Os links levam a fichas externas do Scr
 
 Estas são indicações de estudo audiovisual, sem verificação de transcrições. Procure os títulos nos canais oficiais. Não reproduza piadas, bordões ou falas.
 
-- Porta dos Fundos, **Na Lata**. Liste o que seria esperado de um atendimento comum. Marque quando a franqueza altera a relação entre atendente e cliente. O que a disposição no balcão permite?
+- Porta dos Fundos, **Spoleto**. Liste o que seria esperado de um atendimento comum. Marque quando a pressão para escolher altera a relação entre atendente e cliente. O que a disposição no balcão permite?
 - Monty Python, **Dead Parrot**. Faça duas colunas para evidências físicas e recusas verbais. Pergunte como sustentar um padrão depois de o público já entender a regra.
 - Monty Python, **The Ministry of Silly Walks**. Veja sem som. Compare solenidade da instituição, figurino e deslocamento corporal.
 - Saturday Night Live, **More Cowbell**. Cronometre cada retorno do som. Anote mudanças de distância física e quem valida o comportamento.
