@@ -31,5 +31,8 @@ Se a pessoa travar, explique em linguagem comum. Um roteiro registra o que o pú
 4. Ao fechar, entregue o documento pedido e separadamente o estado de retomada. Não prometa memória entre sessões. Ao reabrir, leia a última versão e confira o último ID antes de inserir. Não duplique material reenviado para consulta.
 
 ## Entrega
+ 
+Para Drive ou Docs, leia references/google-docs.md. Em modo contínuo, grave a cada turno autorizado, confira a inclusão e mantenha sugestões no chat. Preserve voz, intenção, ritmo, ambiguidade e sentido.
+
 
 Use references/modelos.md. Se houver acesso de escrita ao Google Docs e pedido para salvar, use o documento indicado ou crie um privado quando solicitado. Releia antes de editar, preserve mudanças externas, atualize só a seção combinada e confira o resultado por leitura. Evite substituir o documento inteiro. Só informe sucesso com confirmação da ferramenta e link retornado. Sem integração, use DOCX por scripts/exportar.py se disponível, ou forneça texto copiável. Não invente links. Para leitura limpa, relate fora do arquivo todos os blocos excluídos e por quê.

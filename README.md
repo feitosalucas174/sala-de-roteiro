@@ -22,6 +22,12 @@ Uma skill em português para desenvolver peças, filmes, séries, sketches, Reel
 
 Os recursos dependem da conta. O guia não instala extensões nem concede acesso ao Drive. O ZIP contém código opcional para execução local. Para uso sem código, utilize o dossiê em Word ou abra uma cópia no Google Docs.
 
+## Escrever conversando no Google Docs
+
+> Crie um Google Docs privado para este projeto e vá atualizando a cada mensagem. Guarde minhas falas literalmente. Deixe as sugestões no chat. Quando eu disser “pausa”, pare de gravar.
+
+Você também pode indicar um documento existente pelo link. O [modo contínuo](references/google-docs.md) depende de uma integração com escrita já conectada ao assistente. Não há sincronização em segundo plano.
+
 ## Percurso
 
 1. [Da ideia à escaleta](references/desenvolvimento.md) com exemplo de conversa e registro de versões.
